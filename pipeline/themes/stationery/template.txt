@@ -1,0 +1,14 @@
+(isolated elements on pure white background:1.7),
+a coloring page sheet with 4 distinct cute cartoon objects in a 2x2 grid without borders,
+each object centered in its own quadrant, large spacing, no overlap, no background scene,
+
+({obj1}), ({obj2}), ({obj3}), ({obj4}),
+
+children's coloring-book line art,
+
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+
+add only tiny cute outline decorations (very few small stars or hearts),keep background mostly empty,
+no text, no watermark, no logo

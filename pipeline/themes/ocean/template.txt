@@ -1,0 +1,14 @@
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute ocean animal objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+({obj1}), ({obj2}), ({obj3}), ({obj4}),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+non-anthropomorphic animals, no human-like face, no facial expression,
+no emoji-like eyes, no smile, no cheeks, no character face,
+keep background mostly empty,
+no text, no watermark, no logo

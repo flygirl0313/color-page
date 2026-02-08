@@ -1,0 +1,5 @@
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature

@@ -1,0 +1,16 @@
+{
+  "provider": "replicate",
+  "model": "black-forest-labs/flux-2-klein-4b",
+  "poll_interval_seconds": 2,
+  "timeout_seconds": 420,
+  "input_defaults": {
+    "aspect_ratio": "16:9",
+    "go_fast": false,
+    "output_format": "png",
+    "output_quality": 100,
+    "output_megapixels": "4"
+  },
+  "input_field_mapping": {
+    "prompt": "prompt"
+  }
+}

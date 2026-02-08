@@ -1,0 +1,134 @@
+## Prompt 1
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute ocean animal objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(orca whale), (angelfish), (starfish), (clam shell),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+non-anthropomorphic animals, no human-like face, no facial expression,
+no emoji-like eyes, no smile, no cheeks, no character face,
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+human-like face, anthropomorphic, kawaii face, emoji face,
+eyes, eyelashes, smile, mouth, cheeks, blush,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 2
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute ocean animal objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(crab), (shrimp), (pufferfish), (coral reef fish),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+non-anthropomorphic animals, no human-like face, no facial expression,
+no emoji-like eyes, no smile, no cheeks, no character face,
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+human-like face, anthropomorphic, kawaii face, emoji face,
+eyes, eyelashes, smile, mouth, cheeks, blush,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 3
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute ocean animal objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(hammerhead shark), (clownfish), (nautilus shell), (sea turtle),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+non-anthropomorphic animals, no human-like face, no facial expression,
+no emoji-like eyes, no smile, no cheeks, no character face,
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+human-like face, anthropomorphic, kawaii face, emoji face,
+eyes, eyelashes, smile, mouth, cheeks, blush,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 4
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute ocean animal objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(octopus), (dolphin), (humpback whale), (stingray),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+non-anthropomorphic animals, no human-like face, no facial expression,
+no emoji-like eyes, no smile, no cheeks, no character face,
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+human-like face, anthropomorphic, kawaii face, emoji face,
+eyes, eyelashes, smile, mouth, cheeks, blush,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 5
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute ocean animal objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(jellyfish), (swordfish), (lobster), (seahorse),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+non-anthropomorphic animals, no human-like face, no facial expression,
+no emoji-like eyes, no smile, no cheeks, no character face,
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+human-like face, anthropomorphic, kawaii face, emoji face,
+eyes, eyelashes, smile, mouth, cheeks, blush,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature

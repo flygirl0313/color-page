@@ -1,0 +1,11 @@
+{
+  "theme": "ocean_science",
+  "grid": "2x2",
+  "items_per_prompt": 4,
+  "prompts_to_generate": 5,
+  "seed": 20260208,
+  "template_file": "template.txt",
+  "negative_prompt_file": "negative_prompt.txt",
+  "items_file": "../items.txt",
+  "output_dir": "generated_prompts"
+}

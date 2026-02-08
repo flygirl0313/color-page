@@ -1,0 +1,40 @@
+open book
+pencil
+backpack
+alarm clock
+eraser
+ruler
+glue stick
+safety scissors
+crayon
+crayon box
+marker
+colored pencil
+paint brush
+notebook
+spiral notebook
+pencil case
+lunch box
+water bottle
+sticky notes
+paper clip
+binder clip
+stapler
+tape dispenser
+folder
+ring binder
+bookmark
+desk lamp
+whiteboard marker
+chalk
+index cards
+sketchbook
+pencil sharpener
+ballpoint pen
+gel pen
+highlighter
+name tag
+calculator
+clipboard
+glue bottle
+art palette

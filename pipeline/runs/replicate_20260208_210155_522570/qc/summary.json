@@ -1,0 +1,19 @@
+{
+  "run_dir": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_210155_522570",
+  "total": 10,
+  "accepted": 10,
+  "rejected": 0,
+  "thresholds": {
+    "max_color_ratio": 0.005,
+    "max_color_nonwhite_ratio": 0.01,
+    "min_white_ratio": 0.75,
+    "dark_ratio_min": 0.01,
+    "dark_ratio_max": 0.2,
+    "grid_rows": 2,
+    "grid_cols": 2,
+    "quadrant_dark_min": 0.01,
+    "color_delta_threshold": 14,
+    "white_threshold": 245,
+    "dark_threshold": 45
+  }
+}

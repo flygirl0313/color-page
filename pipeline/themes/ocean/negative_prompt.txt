@@ -1,0 +1,8 @@
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+human-like face, anthropomorphic, kawaii face, emoji face,
+eyes, eyelashes, smile, mouth, cheeks, blush,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature

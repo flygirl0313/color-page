@@ -1,0 +1,129 @@
+## Prompt 1
+(isolated elements on pure white background:1.7),
+a set of 4 distinct clear educational illustration ocean animals arranged in a 2x2 grid,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(orca whale), (angelfish), (starfish), (clam shell),
+
+educational coloring-book line art,
+clean smooth outlines, accurate biological features but simplified for children,
+thick consistent line weight, no unnecessary details,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+strict non-anthropomorphic, no cartoon face, no smile, no eyelashes, no human expression,
+keep background completely empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+kawaii face, emoji eyes, smile, blush, anthropomorphic, cartoon character style,
+star decorations, heart decorations, sparkles,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 2
+(isolated elements on pure white background:1.7),
+a set of 4 distinct clear educational illustration ocean animals arranged in a 2x2 grid,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(crab), (shrimp), (pufferfish), (coral reef fish),
+
+educational coloring-book line art,
+clean smooth outlines, accurate biological features but simplified for children,
+thick consistent line weight, no unnecessary details,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+strict non-anthropomorphic, no cartoon face, no smile, no eyelashes, no human expression,
+keep background completely empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+kawaii face, emoji eyes, smile, blush, anthropomorphic, cartoon character style,
+star decorations, heart decorations, sparkles,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 3
+(isolated elements on pure white background:1.7),
+a set of 4 distinct clear educational illustration ocean animals arranged in a 2x2 grid,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(hammerhead shark), (clownfish), (nautilus shell), (sea turtle),
+
+educational coloring-book line art,
+clean smooth outlines, accurate biological features but simplified for children,
+thick consistent line weight, no unnecessary details,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+strict non-anthropomorphic, no cartoon face, no smile, no eyelashes, no human expression,
+keep background completely empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+kawaii face, emoji eyes, smile, blush, anthropomorphic, cartoon character style,
+star decorations, heart decorations, sparkles,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 4
+(isolated elements on pure white background:1.7),
+a set of 4 distinct clear educational illustration ocean animals arranged in a 2x2 grid,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(octopus), (dolphin), (humpback whale), (stingray),
+
+educational coloring-book line art,
+clean smooth outlines, accurate biological features but simplified for children,
+thick consistent line weight, no unnecessary details,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+strict non-anthropomorphic, no cartoon face, no smile, no eyelashes, no human expression,
+keep background completely empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+kawaii face, emoji eyes, smile, blush, anthropomorphic, cartoon character style,
+star decorations, heart decorations, sparkles,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 5
+(isolated elements on pure white background:1.7),
+a set of 4 distinct clear educational illustration ocean animals arranged in a 2x2 grid,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(jellyfish), (swordfish), (lobster), (seahorse),
+
+educational coloring-book line art,
+clean smooth outlines, accurate biological features but simplified for children,
+thick consistent line weight, no unnecessary details,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+strict non-anthropomorphic, no cartoon face, no smile, no eyelashes, no human expression,
+keep background completely empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow,
+grayscale shading, shadow, gradient, textured background,
+underwater scene, ocean background, seabed, plants, rocks, waves,
+kawaii face, emoji eyes, smile, blush, anthropomorphic, cartoon character style,
+star decorations, heart decorations, sparkles,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature

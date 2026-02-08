@@ -1,0 +1,229 @@
+## Prompt 1
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(bookmark), (chalk), (open book), (tape dispenser),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 2
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(crayon box), (sticky notes), (paper clip), (whiteboard marker),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 3
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(ruler), (sketchbook), (ballpoint pen), (glue stick),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 4
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(alarm clock), (water bottle), (folder), (glue bottle),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 5
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(crayon), (pencil), (gel pen), (calculator),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 6
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(safety scissors), (binder clip), (notebook), (art palette),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 7
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(highlighter), (pencil case), (ring binder), (colored pencil),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 8
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(index cards), (name tag), (lunch box), (desk lamp),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 9
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(clipboard), (backpack), (eraser), (pencil sharpener),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature
+
+## Prompt 10
+(isolated elements on pure white background:1.7),
+a set of 4 distinct cute kawaii cartoon objects arranged in a 2x2 grid without borders,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+(marker), (paint brush), (stapler), (spiral notebook),
+
+children's coloring-book line art,
+strict monochrome black ink outlines only on white background,
+thick smooth consistent line weight, rounded kid-friendly shapes,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add only tiny cute outline decorations (very few small stars or hearts),
+keep background mostly empty,
+no text, no watermark, no logo
+
+
+Negative:
+realistic, photo, full color, colored fill, pastel colors, rainbow, skin tone,
+grayscale shading, shadow, gradient, textured background,
+complex composition, clutter, tiny details, messy lines,
+thin faint lines, blurry edges,
+text, letters, numbers, logo, watermark, signature

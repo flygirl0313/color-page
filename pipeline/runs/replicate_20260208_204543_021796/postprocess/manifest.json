@@ -1,0 +1,470 @@
+[
+  {
+    "index": 1,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/1_yp0d7rjw5drmr0cw7n4r0gs03c_1.png",
+    "quadrant": 1,
+    "bbox": [
+      236,
+      207,
+      850,
+      885
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/001_1_yp0d7rjw5drmr0cw7n4r0gs03c_1_q1.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/001.png"
+  },
+  {
+    "index": 2,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/1_yp0d7rjw5drmr0cw7n4r0gs03c_1.png",
+    "quadrant": 2,
+    "bbox": [
+      119,
+      294,
+      794,
+      920
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/002_1_yp0d7rjw5drmr0cw7n4r0gs03c_1_q2.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/002.png"
+  },
+  {
+    "index": 3,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/1_yp0d7rjw5drmr0cw7n4r0gs03c_1.png",
+    "quadrant": 3,
+    "bbox": [
+      265,
+      222,
+      877,
+      791
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/003_1_yp0d7rjw5drmr0cw7n4r0gs03c_1_q3.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/003.png"
+  },
+  {
+    "index": 4,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/1_yp0d7rjw5drmr0cw7n4r0gs03c_1.png",
+    "quadrant": 4,
+    "bbox": [
+      109,
+      193,
+      761,
+      794
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/004_1_yp0d7rjw5drmr0cw7n4r0gs03c_1_q4.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/004.png"
+  },
+  {
+    "index": 5,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/3_f1hd5ex975rmr0cw7n4tpj3rg0_1.png",
+    "quadrant": 1,
+    "bbox": [
+      228,
+      256,
+      936,
+      960
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/005_3_f1hd5ex975rmr0cw7n4tpj3rg0_1_q1.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/005.png"
+  },
+  {
+    "index": 6,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/3_f1hd5ex975rmr0cw7n4tpj3rg0_1.png",
+    "quadrant": 2,
+    "bbox": [
+      83,
+      303,
+      842,
+      920
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/006_3_f1hd5ex975rmr0cw7n4tpj3rg0_1_q2.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/006.png"
+  },
+  {
+    "index": 7,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/3_f1hd5ex975rmr0cw7n4tpj3rg0_1.png",
+    "quadrant": 3,
+    "bbox": [
+      306,
+      64,
+      752,
+      824
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/007_3_f1hd5ex975rmr0cw7n4tpj3rg0_1_q3.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/007.png"
+  },
+  {
+    "index": 8,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/3_f1hd5ex975rmr0cw7n4tpj3rg0_1.png",
+    "quadrant": 4,
+    "bbox": [
+      204,
+      110,
+      696,
+      788
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/008_3_f1hd5ex975rmr0cw7n4tpj3rg0_1_q4.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/008.png"
+  },
+  {
+    "index": 9,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/4_ft55weekhdrmt0cw7n4v9k63xm_1.png",
+    "quadrant": 1,
+    "bbox": [
+      214,
+      186,
+      893,
+      921
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/009_4_ft55weekhdrmt0cw7n4v9k63xm_1_q1.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/009.png"
+  },
+  {
+    "index": 10,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/4_ft55weekhdrmt0cw7n4v9k63xm_1.png",
+    "quadrant": 2,
+    "bbox": [
+      108,
+      125,
+      776,
+      1024
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/010_4_ft55weekhdrmt0cw7n4v9k63xm_1_q2.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/010.png"
+  },
+  {
+    "index": 11,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/4_ft55weekhdrmt0cw7n4v9k63xm_1.png",
+    "quadrant": 3,
+    "bbox": [
+      277,
+      215,
+      891,
+      851
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/011_4_ft55weekhdrmt0cw7n4v9k63xm_1_q3.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/011.png"
+  },
+  {
+    "index": 12,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/4_ft55weekhdrmt0cw7n4v9k63xm_1.png",
+    "quadrant": 4,
+    "bbox": [
+      269,
+      90,
+      678,
+      861
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/012_4_ft55weekhdrmt0cw7n4v9k63xm_1_q4.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/012.png"
+  },
+  {
+    "index": 13,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/5_mh37hmqxyxrmt0cw7n4tywt4cg_1.png",
+    "quadrant": 1,
+    "bbox": [
+      186,
+      215,
+      934,
+      1016
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/013_5_mh37hmqxyxrmt0cw7n4tywt4cg_1_q1.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/013.png"
+  },
+  {
+    "index": 14,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/5_mh37hmqxyxrmt0cw7n4tywt4cg_1.png",
+    "quadrant": 2,
+    "bbox": [
+      94,
+      235,
+      839,
+      1005
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/014_5_mh37hmqxyxrmt0cw7n4tywt4cg_1_q2.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/014.png"
+  },
+  {
+    "index": 15,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/5_mh37hmqxyxrmt0cw7n4tywt4cg_1.png",
+    "quadrant": 3,
+    "bbox": [
+      160,
+      67,
+      929,
+      827
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/015_5_mh37hmqxyxrmt0cw7n4tywt4cg_1_q3.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/015.png"
+  },
+  {
+    "index": 16,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/5_mh37hmqxyxrmt0cw7n4tywt4cg_1.png",
+    "quadrant": 4,
+    "bbox": [
+      69,
+      106,
+      842,
+      829
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/016_5_mh37hmqxyxrmt0cw7n4tywt4cg_1_q4.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/016.png"
+  },
+  {
+    "index": 17,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/6_3bsc329a8xrmw0cw7n59fr1npr_1.png",
+    "quadrant": 1,
+    "bbox": [
+      174,
+      106,
+      834,
+      870
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/017_6_3bsc329a8xrmw0cw7n59fr1npr_1_q1.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/017.png"
+  },
+  {
+    "index": 18,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/6_3bsc329a8xrmw0cw7n59fr1npr_1.png",
+    "quadrant": 2,
+    "bbox": [
+      263,
+      118,
+      776,
+      974
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/018_6_3bsc329a8xrmw0cw7n59fr1npr_1_q2.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/018.png"
+  },
+  {
+    "index": 19,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/6_3bsc329a8xrmw0cw7n59fr1npr_1.png",
+    "quadrant": 3,
+    "bbox": [
+      240,
+      163,
+      807,
+      852
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/019_6_3bsc329a8xrmw0cw7n59fr1npr_1_q3.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/019.png"
+  },
+  {
+    "index": 20,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/6_3bsc329a8xrmw0cw7n59fr1npr_1.png",
+    "quadrant": 4,
+    "bbox": [
+      77,
+      191,
+      888,
+      844
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/020_6_3bsc329a8xrmw0cw7n59fr1npr_1_q4.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/020.png"
+  },
+  {
+    "index": 21,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/7_bdyxbnjb19rmw0cw7n5acpp2cg_1.png",
+    "quadrant": 1,
+    "bbox": [
+      246,
+      218,
+      918,
+      905
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/021_7_bdyxbnjb19rmw0cw7n5acpp2cg_1_q1.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/021.png"
+  },
+  {
+    "index": 22,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/7_bdyxbnjb19rmw0cw7n5acpp2cg_1.png",
+    "quadrant": 2,
+    "bbox": [
+      111,
+      216,
+      856,
+      1023
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/022_7_bdyxbnjb19rmw0cw7n5acpp2cg_1_q2.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/022.png"
+  },
+  {
+    "index": 23,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/7_bdyxbnjb19rmw0cw7n5acpp2cg_1.png",
+    "quadrant": 3,
+    "bbox": [
+      200,
+      174,
+      885,
+      859
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/023_7_bdyxbnjb19rmw0cw7n5acpp2cg_1_q3.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/023.png"
+  },
+  {
+    "index": 24,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/7_bdyxbnjb19rmw0cw7n5acpp2cg_1.png",
+    "quadrant": 4,
+    "bbox": [
+      210,
+      158,
+      840,
+      843
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/024_7_bdyxbnjb19rmw0cw7n5acpp2cg_1_q4.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/024.png"
+  },
+  {
+    "index": 25,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/8_k6yymrvpr9rmw0cw7n58jyttb8_1.png",
+    "quadrant": 1,
+    "bbox": [
+      234,
+      167,
+      837,
+      937
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/025_8_k6yymrvpr9rmw0cw7n58jyttb8_1_q1.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/025.png"
+  },
+  {
+    "index": 26,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/8_k6yymrvpr9rmw0cw7n58jyttb8_1.png",
+    "quadrant": 2,
+    "bbox": [
+      76,
+      234,
+      851,
+      915
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/026_8_k6yymrvpr9rmw0cw7n58jyttb8_1_q2.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/026.png"
+  },
+  {
+    "index": 27,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/8_k6yymrvpr9rmw0cw7n58jyttb8_1.png",
+    "quadrant": 3,
+    "bbox": [
+      188,
+      117,
+      944,
+      772
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/027_8_k6yymrvpr9rmw0cw7n58jyttb8_1_q3.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/027.png"
+  },
+  {
+    "index": 28,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/8_k6yymrvpr9rmw0cw7n58jyttb8_1.png",
+    "quadrant": 4,
+    "bbox": [
+      156,
+      81,
+      787,
+      803
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/028_8_k6yymrvpr9rmw0cw7n58jyttb8_1_q4.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/028.png"
+  },
+  {
+    "index": 29,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/9_k80p2q4c49rmr0cw7n5baaqwwc_1.png",
+    "quadrant": 1,
+    "bbox": [
+      257,
+      154,
+      814,
+      926
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/029_9_k80p2q4c49rmr0cw7n5baaqwwc_1_q1.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/029.png"
+  },
+  {
+    "index": 30,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/9_k80p2q4c49rmr0cw7n5baaqwwc_1.png",
+    "quadrant": 2,
+    "bbox": [
+      134,
+      222,
+      878,
+      959
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/030_9_k80p2q4c49rmr0cw7n5baaqwwc_1_q2.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/030.png"
+  },
+  {
+    "index": 31,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/9_k80p2q4c49rmr0cw7n5baaqwwc_1.png",
+    "quadrant": 3,
+    "bbox": [
+      137,
+      53,
+      923,
+      826
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/031_9_k80p2q4c49rmr0cw7n5baaqwwc_1_q3.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/031.png"
+  },
+  {
+    "index": 32,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/9_k80p2q4c49rmr0cw7n5baaqwwc_1.png",
+    "quadrant": 4,
+    "bbox": [
+      193,
+      150,
+      776,
+      823
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/032_9_k80p2q4c49rmr0cw7n5baaqwwc_1_q4.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/032.png"
+  },
+  {
+    "index": 33,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/10_cs96zrxb9hrmr0cw7n5bvsb3dc_1.png",
+    "quadrant": 1,
+    "bbox": [
+      214,
+      155,
+      882,
+      1013
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/033_10_cs96zrxb9hrmr0cw7n5bvsb3dc_1_q1.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/033.png"
+  },
+  {
+    "index": 34,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/10_cs96zrxb9hrmr0cw7n5bvsb3dc_1.png",
+    "quadrant": 2,
+    "bbox": [
+      57,
+      295,
+      830,
+      1020
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/034_10_cs96zrxb9hrmr0cw7n5bvsb3dc_1_q2.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/034.png"
+  },
+  {
+    "index": 35,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/10_cs96zrxb9hrmr0cw7n5bvsb3dc_1.png",
+    "quadrant": 3,
+    "bbox": [
+      224,
+      221,
+      886,
+      704
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/035_10_cs96zrxb9hrmr0cw7n5bvsb3dc_1_q3.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/035.png"
+  },
+  {
+    "index": 36,
+    "source": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/images/10_cs96zrxb9hrmr0cw7n5bvsb3dc_1.png",
+    "quadrant": 4,
+    "bbox": [
+      58,
+      122,
+      756,
+      851
+    ],
+    "crop_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops/036_10_cs96zrxb9hrmr0cw7n5bvsb3dc_1_q4.png",
+    "page_file": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages/036.png"
+  }
+]

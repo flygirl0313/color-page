@@ -1,0 +1,14 @@
+{
+  "run_dir": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796",
+  "source_images": 9,
+  "grid_rows": 2,
+  "grid_cols": 2,
+  "total_crops": 36,
+  "no_upscale": true,
+  "content_bg_threshold": 245,
+  "content_padding_ratio": 0.1,
+  "bw_threshold": 215,
+  "crops_dir": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/crops",
+  "pages_dir": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/pages",
+  "pdf": "/Users/meng/Desktop/workspace/color-page/pipeline/runs/replicate_20260208_204543_021796/postprocess/coloring_pages_a4.pdf"
+}

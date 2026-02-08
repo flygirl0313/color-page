@@ -1,0 +1,12 @@
+(isolated elements on pure white background:1.7),
+a set of 4 distinct super cute kawaii ocean animal characters arranged in a 2x2 grid,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+({obj1}), ({obj2}), ({obj3}), ({obj4}),
+
+children's coloring-book line art,
+thick bold rounded outlines, soft shapes, very friendly appearance,
+big sparkling eyes, happy smile, cute blush,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+add tiny bubbles and sparkles for decoration,
+no text, no watermark, no logo

@@ -1,0 +1,13 @@
+(isolated elements on pure white background:1.7),
+a set of 4 distinct clear educational illustration ocean animals arranged in a 2x2 grid,
+each object centered in its own quadrant, ample whitespace, no overlap, no background scene,
+
+({obj1}), ({obj2}), ({obj3}), ({obj4}),
+
+educational coloring-book line art,
+clean smooth outlines, accurate biological features but simplified for children,
+thick consistent line weight, no unnecessary details,
+outline-only, no fill, no color, no shading, no gray, no gradients, no hatching,
+strict non-anthropomorphic, no cartoon face, no smile, no eyelashes, no human expression,
+keep background completely empty,
+no text, no watermark, no logo

@@ -1,0 +1,18 @@
+{
+  "provider": "replicate",
+  "model": "prunaai/z-image-turbo",
+  "poll_interval_seconds": 2,
+  "timeout_seconds": 420,
+  "input_defaults": {
+    "width": 1536,
+    "height": 2048,
+    "go_fast": false,
+    "output_format": "png",
+    "output_quality": 100,
+    "guidance_scale": 0,
+    "num_inference_steps": 12
+  },
+  "input_field_mapping": {
+    "prompt": "prompt"
+  }
+}
